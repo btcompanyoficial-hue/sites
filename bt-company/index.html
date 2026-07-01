@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>B&T Company</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header" id="top">
+      <a class="logo" href="#inicio" aria-label="B&T Company">
+        <span>B<span>&amp;</span>T</span>
+        <small>Company</small>
+      </a>
+
+      <nav class="main-nav" aria-label="Menu principal">
+        <a class="nav-link active" href="#inicio">Inicio</a>
+        <a class="nav-link" href="#sobre">Sobre</a>
+        <a class="nav-link" href="#empresas">Empresas</a>
+        <a class="nav-link" href="#ecossistema">Ecossistema</a>
+        <a class="nav-link" href="#noticias">Noticias</a>
+        <a class="nav-link" href="#contato">Contato</a>
+      </nav>
+
+      <a class="contact-btn" href="#contato"><i data-lucide="message-square"></i> Fale conosco</a>
+      <button class="menu-toggle" type="button" aria-label="Abrir menu" aria-expanded="false">
+        <i data-lucide="menu"></i>
+      </button>
+    </header>
+
+    <main>
+      <section class="hero section" id="inicio">
+        <div class="hero-bg"></div>
+        <div class="container hero-grid">
+          <div class="hero-copy reveal">
+            <h1>B<span>&amp;</span>T Company</h1>
+            <h2>Mais que uma marca, <em>uma identidade.</em></h2>
+            <p>Solucoes criativas e estrategicas para fortalecer a presenca da sua marca.</p>
+            <div class="actions">
+              <a class="btn primary" href="#empresas">Conheca nossas empresas <i data-lucide="arrow-right"></i></a>
+              <a class="btn secondary" href="#contato">Entre em contato <i data-lucide="mail"></i></a>
+            </div>
+            <div class="hero-points">
+              <span><i data-lucide="target"></i> Estrategia</span>
+              <span><i data-lucide="lightbulb"></i> Criatividade</span>
+              <span><i data-lucide="bar-chart-3"></i> Resultados</span>
+            </div>
+          </div>
+
+          <div class="orbit reveal">
+            <div class="orbit-ring"></div>
+            <div class="orbit-center">
+              <strong>B<span>&amp;</span>T</strong>
+              <small>Company</small>
+            </div>
+            <article class="orbit-card arts"><i data-lucide="palette"></i><strong>B&T</strong><small>Arts</small></article>
+            <article class="orbit-card bytes"><i data-lucide="code-2"></i><strong>B&T</strong><small>Bytes</small></article>
+            <article class="orbit-card bikes"><i data-lucide="bike"></i><strong>B&T</strong><small>Bikes</small></article>
+            <article class="orbit-card achados"><i data-lucide="shopping-bag"></i><strong>B&T</strong><small>Achadinhos</small></article>
+            <article class="orbit-card sabor"><i data-lucide="cloche"></i><strong>B&T</strong><small>Sabor</small></article>
+          </div>
+        </div>
+      </section>
+
+      <section class="about section" id="sobre">
+        <div class="container two-col">
+          <div class="section-copy reveal">
+            <span class="eyebrow">Quem somos</span>
+            <h2>Conectamos ideias, negocios e pessoas.</h2>
+            <p>A B&T Company nasceu com o proposito de desenvolver e administrar empresas inovadoras em diferentes segmentos.</p>
+            <p>Nossa missao e transformar ideias em negocios solidos, promovendo inovacao, qualidade e experiencias que impactam positivamente pessoas e comunidades.</p>
+            <p>Atuamos em areas como tecnologia, arte, ciclismo, comercio digital e gastronomia, sempre buscando excelencia, criatividade e crescimento sustentavel.</p>
+            <a class="btn secondary" href="#ecossistema">Saiba mais sobre nos <i data-lucide="arrow-right"></i></a>
+          </div>
+          <div class="image-frame reveal">
+            <img src="https://images.unsplash.com/photo-1556761175-b413da4baf72?auto=format&fit=crop&w=1100&q=85" alt="Reuniao corporativa moderna" />
+          </div>
+        </div>
+      </section>
+
+      <section class="companies section" id="empresas">
+        <div class="container">
+          <div class="section-title reveal">
+            <span></span>
+            <h2>Nossas empresas</h2>
+            <span></span>
+          </div>
+          <div class="cards-grid">
+            <article class="company-card reveal" style="--accent:#7c3aed"><i data-lucide="palette"></i><h3>B&T Arts</h3><p>Criatividade, design e producao artistica para transformar ideias em experiencias visuais.</p><a href="#contato">Conhecer <i data-lucide="arrow-right"></i></a></article>
+            <article class="company-card reveal" style="--accent:#1d4ed8"><i data-lucide="code-2"></i><h3>B&T Bytes</h3><p>Solucoes em tecnologia, desenvolvimento de software, automacao e inovacao digital.</p><a href="#contato">Conhecer <i data-lucide="arrow-right"></i></a></article>
+            <article class="company-card reveal" style="--accent:#15803d"><i data-lucide="bike"></i><h3>B&T Bikes</h3><p>Incentivando mobilidade, lazer e qualidade de vida atraves do universo do ciclismo.</p><a href="#contato">Conhecer <i data-lucide="arrow-right"></i></a></article>
+            <article class="company-card reveal" style="--accent:#d97706"><i data-lucide="shopping-bag"></i><h3>B&T Achadinhos</h3><p>Produtos selecionados com excelente custo-beneficio, reunindo praticidade e economia.</p><a href="#contato">Conhecer <i data-lucide="arrow-right"></i></a></article>
+            <article class="company-card reveal" style="--accent:#dc2626"><i data-lucide="cloche"></i><h3>B&T Sabor & Tradicao</h3><p>Gastronomia que une tradicao, sabor e experiencias unicas a mesa.</p><a href="#contato">Conhecer <i data-lucide="arrow-right"></i></a></article>
+          </div>
+        </div>
+      </section>
+
+      <section class="ecosystem section" id="ecossistema">
+        <div class="container ecosystem-grid">
+          <div class="mini-orbit reveal">
+            <div class="mini-center">B<span>&amp;</span>T</div>
+            <span class="mini-item i1">Arts</span>
+            <span class="mini-item i2">Bytes</span>
+            <span class="mini-item i3">Bikes</span>
+            <span class="mini-item i4">Achadinhos</span>
+            <span class="mini-item i5">Sabor</span>
+          </div>
+          <div class="reveal">
+            <div class="section-title compact"><span></span><h2>Nossos diferenciais</h2><span></span></div>
+            <div class="features-grid">
+              <article><i data-lucide="users"></i><strong>Empresas Integradas</strong></article>
+              <article><i data-lucide="lightbulb"></i><strong>Inovacao Constante</strong></article>
+              <article><i data-lucide="pie-chart"></i><strong>Diversidade de Segmentos</strong></article>
+              <article><i data-lucide="briefcase"></i><strong>Gestao Profissional</strong></article>
+              <article><i data-lucide="badge-check"></i><strong>Atendimento de Excelencia</strong></article>
+              <article><i data-lucide="leaf"></i><strong>Crescimento Sustentavel</strong></article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="purpose section">
+        <div class="container purpose-grid">
+          <article class="purpose-card reveal"><i data-lucide="target"></i><h3>Nossa missao</h3><p>Desenvolver empresas inovadoras que entreguem valor as pessoas, promovendo qualidade, criatividade e crescimento sustentavel.</p></article>
+          <article class="purpose-card reveal"><i data-lucide="eye"></i><h3>Nossa visao</h3><p>Ser reconhecida como um grupo empresarial de referencia em inovacao, diversidade de negocios e impacto positivo.</p></article>
+          <article class="purpose-card values reveal"><i data-lucide="gem"></i><h3>Nossos valores</h3><div><span>Inovacao</span><span>Qualidade</span><span>Transparencia</span><span>Etica</span><span>Criatividade</span><span>Compromisso</span><span>Sustentabilidade</span><span>Foco nas pessoas</span></div></article>
+        </div>
+      </section>
+
+      <section class="numbers section">
+        <div class="container stats-grid reveal">
+          <article><i data-lucide="building-2"></i><strong data-count="5">0</strong><span>Empresas</span></article>
+          <article><i data-lucide="pie-chart"></i><strong data-count="5" data-suffix="+">0</strong><span>Segmentos de atuacao</span></article>
+          <article><i data-lucide="rocket"></i><strong data-count="20" data-suffix="+">0</strong><span>Projetos em desenvolvimento</span></article>
+          <article><i data-lucide="users"></i><strong data-count="1000" data-suffix="+">0</strong><span>Clientes atendidos</span></article>
+          <article><i data-lucide="handshake"></i><strong data-count="50" data-suffix="+">0</strong><span>Parceiros estrategicos</span></article>
+        </div>
+      </section>
+
+      <section class="news section" id="noticias">
+        <div class="container">
+          <div class="news-head reveal">
+            <h2>Noticias</h2>
+            <a href="#noticias">Ver todas as noticias <i data-lucide="arrow-right"></i></a>
+          </div>
+          <div class="news-grid">
+            <article class="news-card reveal"><img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=600&q=80" alt="Tecnologia" /><span>Tecnologia</span><h3>Novo projeto da B&T Bytes</h3><time>20 de maio de 2024</time><a href="#contato">Ler mais <i data-lucide="arrow-right"></i></a></article>
+            <article class="news-card reveal"><img src="https://images.unsplash.com/photo-1541625602330-2277a4c46182?auto=format&fit=crop&w=600&q=80" alt="Ciclismo" /><span>Evento</span><h3>Evento de ciclismo B&T Bikes 2024</h3><time>18 de maio de 2024</time><a href="#contato">Ler mais <i data-lucide="arrow-right"></i></a></article>
+            <article class="news-card reveal"><img src="https://images.unsplash.com/photo-1531058020387-3be344556be6?auto=format&fit=crop&w=600&q=80" alt="Galeria de arte" /><span>Arte</span><h3>Exposicao da B&T Arts</h3><time>15 de maio de 2024</time><a href="#contato">Ler mais <i data-lucide="arrow-right"></i></a></article>
+            <article class="news-card reveal"><img src="https://images.unsplash.com/photo-1555529669-e69e7aa0ba9a?auto=format&fit=crop&w=600&q=80" alt="Compras" /><span>Promocoes</span><h3>Descontos imperdiveis na B&T Achadinhos</h3><time>10 de maio de 2024</time><a href="#contato">Ler mais <i data-lucide="arrow-right"></i></a></article>
+            <article class="news-card reveal"><img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=600&q=80" alt="Gastronomia" /><span>Novidades</span><h3>Novos sabores no Sabor & Tradicao</h3><time>08 de maio de 2024</time><a href="#contato">Ler mais <i data-lucide="arrow-right"></i></a></article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer" id="contato">
+      <div class="footer-wave"></div>
+      <div class="container footer-grid">
+        <div>
+          <a class="logo footer-logo" href="#inicio"><span>B<span>&amp;</span>T</span><small>Company</small></a>
+          <p>Mais que uma marca, <strong>uma identidade.</strong></p>
+        </div>
+        <div>
+          <h3>Links rapidos</h3>
+          <a href="#inicio">Inicio</a>
+          <a href="#sobre">Sobre</a>
+          <a href="#empresas">Empresas</a>
+          <a href="#ecossistema">Ecossistema</a>
+          <a href="#noticias">Noticias</a>
+        </div>
+        <div>
+          <h3>Institucional</h3>
+          <a href="#contato">Politica de Privacidade</a>
+          <a href="#contato">Termos de Uso</a>
+          <h3>Siga-nos</h3>
+          <div class="socials">
+            <a href="#" aria-label="LinkedIn"><i data-lucide="linkedin"></i></a>
+            <a href="#" aria-label="Instagram"><i data-lucide="instagram"></i></a>
+            <a href="#" aria-label="Facebook"><i data-lucide="facebook"></i></a>
+            <a href="#" aria-label="YouTube"><i data-lucide="youtube"></i></a>
+          </div>
+        </div>
+        <div class="map-card" aria-label="Mapa estilizado">
+          <i data-lucide="map-pin"></i>
+        </div>
+      </div>
+      <p class="copyright">© 2024 B&T Company. Todos os direitos reservados.</p>
+    </footer>
+
+    <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
