@@ -2,32 +2,42 @@ const header = document.querySelector(".site-header");
 const menuToggle = document.querySelector(".menu-toggle");
 const nav = document.querySelector(".main-nav");
 const navLinks = [...document.querySelectorAll(".nav-link")];
-const sections = [...document.querySelectorAll("main section[id]")];
+const sections = [...document.querySelectorAll("main section[id], footer[id]")];
 
-if (window.lucide) {
-  window.lucide.createIcons();
+function refreshIcons() {
+  if (window.lucide) {
+    window.lucide.createIcons();
+  }
 }
 
-menuToggle.addEventListener("click", () => {
-  const isOpen = nav.classList.toggle("open");
-  menuToggle.setAttribute("aria-expanded", String(isOpen));
-  const icon = isOpen ? "x" : "menu";
-  menuToggle.innerHTML = `<i data-lucide="${icon}"></i>`;
-  if (window.lucide) window.lucide.createIcons();
-});
+refreshIcons();
+
+if (menuToggle && nav) {
+  menuToggle.addEventListener("click", () => {
+    const isOpen = nav.classList.toggle("open");
+    menuToggle.setAttribute("aria-expanded", String(isOpen));
+    const icon = isOpen ? "x" : "menu";
+    menuToggle.innerHTML = `<i data-lucide="${icon}"></i>`;
+    refreshIcons();
+  });
+}
 
 navLinks.forEach((link) => {
   link.addEventListener("click", () => {
-    nav.classList.remove("open");
-    menuToggle.setAttribute("aria-expanded", "false");
-    menuToggle.innerHTML = '<i data-lucide="menu"></i>';
-    if (window.lucide) window.lucide.createIcons();
+    if (nav) nav.classList.remove("open");
+    if (menuToggle) {
+      menuToggle.setAttribute("aria-expanded", "false");
+      menuToggle.innerHTML = '<i data-lucide="menu"></i>';
+    }
+    refreshIcons();
   });
 });
 
-window.addEventListener("scroll", () => {
-  header.classList.toggle("scrolled", window.scrollY > 24);
-});
+if (header) {
+  window.addEventListener("scroll", () => {
+    header.classList.toggle("scrolled", window.scrollY > 24);
+  });
+}
 
 const revealObserver = new IntersectionObserver(
   (entries) => {
